@@ -1,4 +1,4 @@
-    # Udaan Learning Workspace
+# Udaan Learning Workspace
 
 Demonstration tool for an imaginary NGO. Session notes are synthetic.
 
