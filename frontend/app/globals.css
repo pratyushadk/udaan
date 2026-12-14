@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:focus-visible {
+  outline: 2px solid #006b4d;
+  outline-offset: 2px;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+@keyframes row-wash {
+  from {
+    background-color: #e7f3ee;
+  }
+  to {
+    background-color: transparent;
+  }
+}
+
+.row-wash {
+  animation: row-wash 2.6s ease forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .row-wash {
+    animation: none;
+    background-color: #e7f3ee;
+  }
+}
