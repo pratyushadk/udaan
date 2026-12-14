@@ -246,7 +246,7 @@ def _store_focus_suggestion(db: Session, pairs: list[tuple[str, str]]) -> None:
     db.add(FocusSuggestion(text=text, created_at=_now()))
 
 
-@app.get("/api/health")
+@app.api_route("/api/health", methods=["GET", "HEAD"])
 def health():
     return {
         "status": "ok",
